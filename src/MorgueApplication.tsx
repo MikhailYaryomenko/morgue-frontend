@@ -1,7 +1,9 @@
+import DeceasedExamplePage from "./pages/DeceasedExamplePage";
+
 export default function MorgueApplication() {
 	return (
 		<>
-			<p>Morgue application</p>
+			<DeceasedExamplePage />
 		</>
 	);
 }
