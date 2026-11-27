@@ -1,5 +1,6 @@
 {
 	"deceasedExample": {
-		"enterDeceasedNumber": "Enter deceased number:"
+		"enterDeceasedNumber": "Enter deceased number:",
+		"addDeceased": "Add"
 	}
 }
