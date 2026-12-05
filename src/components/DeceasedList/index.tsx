@@ -13,23 +13,11 @@ interface Deceased {
 	lastModifiedAt: string;
 }
 
-export default function DeceasedList() {
-	const [deceasedList, setDeceasedList] = useState<Deceased[]>([]);
+interface DeceasedListProps {
+	deceasedList: Deceased[];
+}
 
-	useEffect(() => {
-		async function getDeceased() {
-			try {
-				const res = await api.get("/deceased?page=1&size=4");
-				setDeceasedList(res.data.content);
-				console.log(res.data);
-			} catch (err) {
-				console.error(err);
-			}
-		}
-
-		getDeceased();
-	}, []);
-
+export default function DeceasedList({ deceasedList }: DeceasedListProps) {
 	return (
 		<div className={styles.list}>
 			{deceasedList.map((deceased) => (
