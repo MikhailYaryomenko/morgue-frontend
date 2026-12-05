@@ -8,7 +8,6 @@ const translations = { en, ru };
 import styles from "./deceasedExamplePage.module.css";
 
 import DeceasedList from "../../components/DeceasedList";
-import DeceasedListElement from "../../components/DeceasedListElement";
 
 async function handleCreate(
 	deceasedIdRef: React.RefObject<HTMLInputElement | null>,
@@ -58,15 +57,7 @@ export default function DeceasedExamplePage() {
 					{t.deceasedExample.addDeceased}
 				</button>
 			</div>
-			<DeceasedList>
-				<DeceasedListElement />
-				<DeceasedListElement />
-				<DeceasedListElement />
-				<DeceasedListElement />
-				<DeceasedListElement />
-				<DeceasedListElement />
-				<DeceasedListElement />
-			</DeceasedList>
+			<DeceasedList />
 		</>
 	);
 }
