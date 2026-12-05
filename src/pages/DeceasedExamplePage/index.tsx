@@ -7,6 +7,9 @@ const translations = { en, ru };
 
 import styles from "./deceasedExamplePage.module.css";
 
+import DeceasedList from "../../components/DeceasedList";
+import DeceasedListElement from "../../components/DeceasedListElement";
+
 async function handleCreate(
 	deceasedIdRef: React.RefObject<HTMLInputElement | null>,
 ) {
@@ -35,21 +38,35 @@ export default function DeceasedExamplePage() {
 	const deceasedIdRef = useRef<HTMLInputElement>(null);
 
 	return (
-		<div>
-			<label htmlFor="name" className={styles.label}>
-				{t.deceasedExample.enterDeceasedNumber}
-			</label>
-			<input
-				ref={deceasedIdRef}
-				className={styles.input}
-				type="text"
-				id="name"
-				name="name"
-				required
-			/>
-			<button type="button" onClick={() => handleCreate(deceasedIdRef)}>
-				{t.deceasedExample.addDeceased}
-			</button>
-		</div>
+		<>
+			<div>
+				<label htmlFor="name" className={styles.label}>
+					{t.deceasedExample.enterDeceasedNumber}
+				</label>
+				<input
+					ref={deceasedIdRef}
+					className={styles.input}
+					type="text"
+					id="name"
+					name="name"
+					required
+				/>
+				<button
+					type="button"
+					onClick={() => handleCreate(deceasedIdRef)}
+				>
+					{t.deceasedExample.addDeceased}
+				</button>
+			</div>
+			<DeceasedList>
+				<DeceasedListElement />
+				<DeceasedListElement />
+				<DeceasedListElement />
+				<DeceasedListElement />
+				<DeceasedListElement />
+				<DeceasedListElement />
+				<DeceasedListElement />
+			</DeceasedList>
+		</>
 	);
 }
