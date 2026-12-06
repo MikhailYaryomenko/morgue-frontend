@@ -1,5 +1,10 @@
 .container {
-	display: flexbox;
+	display: flex;
 	flex-direction: row;
 	align-items: center;
+	border: solid 1px blue;
+}
+
+.data {
+	padding: 3px;
 }

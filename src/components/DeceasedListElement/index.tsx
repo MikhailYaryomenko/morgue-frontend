@@ -17,10 +17,10 @@ export default function DeceasedListElement({
 }: DeceasedListElementProps) {
 	return (
 		<div className={styles.container}>
-			<p>{deceased.createdAt}</p>
-			<p>{deceased.deceasedId}</p>
-			<p>{deceased.lastModifiedAt}</p>
-			<p>{deceased.deletionRequested}</p>
+			<p className={styles.data}>{deceased.createdAt}</p>
+			<p className={styles.data}>{deceased.deceasedId}</p>
+			<p className={styles.data}>{deceased.lastModifiedAt}</p>
+			<p className={styles.data}>{deceased.deletionRequested}</p>
 		</div>
 	);
 }
