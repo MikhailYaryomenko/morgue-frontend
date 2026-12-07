@@ -2,5 +2,10 @@
 	"deceasedExample": {
 		"enterDeceasedNumber": "Введите номер спящего:",
 		"addDeceased": "Добавить"
+	},
+	"deceasedColumns": {
+		"createdAt": "Дата создания",
+		"deceasedId": "Номер cпящего",
+		"lastModifiedAt": "Дата изменения"
 	}
 }

@@ -1,3 +1,16 @@
 .list {
 	border: 1px red solid;
 }
+
+.columns {
+	border: 1px green solid;
+	display: flex;
+	flex-direction: row;
+}
+
+.columns > p {
+	margin: 4px 0px 4px 0px;
+	width: 150px;
+	display: flex;
+	justify-content: center;
+}

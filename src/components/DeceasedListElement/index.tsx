@@ -1,3 +1,4 @@
+import { formatDate } from "../../utility/formatDate";
 import styles from "./deceasedListElement.module.css";
 
 interface Deceased {
@@ -17,10 +18,10 @@ export default function DeceasedListElement({
 }: DeceasedListElementProps) {
 	return (
 		<div className={styles.container}>
-			<p className={styles.data}>{deceased.createdAt}</p>
+			<p className={styles.data}>{formatDate(deceased.createdAt)}</p>
 			<p className={styles.data}>{deceased.deceasedId}</p>
-			<p className={styles.data}>{deceased.lastModifiedAt}</p>
-			<p className={styles.data}>{deceased.deletionRequested}</p>
+			<p className={styles.data}>{formatDate(deceased.lastModifiedAt)}</p>
+			{/* <p className={styles.data}>{deceased.deletionRequested}</p> */}
 		</div>
 	);
 }

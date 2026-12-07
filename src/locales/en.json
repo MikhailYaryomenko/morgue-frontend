@@ -2,5 +2,10 @@
 	"deceasedExample": {
 		"enterDeceasedNumber": "Enter deceased number:",
 		"addDeceased": "Add"
+	},
+	"deceasedColumns": {
+		"createdAt": "created",
+		"deceasedId": "deceased ID",
+		"lastModifiedAt": "last modified"
 	}
 }
