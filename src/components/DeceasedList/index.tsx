@@ -18,6 +18,8 @@ interface DeceasedListProps {
 	deceasedList: Deceased[];
 }
 
+// TODO: extract dictionaries to single file
+
 export default function DeceasedList({ deceasedList }: DeceasedListProps) {
 	const language = "en";
 	const t = translations[language];
