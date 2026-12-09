@@ -13,8 +13,6 @@ interface DeceasedListElementProps {
 	deceased: Deceased;
 }
 
-// TODO: Improve
-
 export default function DeceasedListElement({
 	deceased,
 }: DeceasedListElementProps) {

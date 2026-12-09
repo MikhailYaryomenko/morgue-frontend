@@ -1,9 +1,7 @@
 import api from "../../api/api";
 import { useEffect, useRef, useState } from "react";
 
-import en from "../../locales/en.json";
-import ru from "../../locales/ru.json";
-const translations = { en, ru };
+import t from "../../locales/dictionary";
 
 import styles from "./deceasedExamplePage.module.css";
 import DeceasedList from "../../components/DeceasedList";
@@ -17,9 +15,6 @@ interface Deceased {
 }
 
 export default function DeceasedExamplePage() {
-	const language = "en";
-	const t = translations[language];
-
 	const deceasedIdRef = useRef<HTMLInputElement>(null);
 	const [deceasedList, setDeceasedList] = useState<Deceased[]>([]);
 

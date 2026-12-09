@@ -1,9 +1,6 @@
 import DeceasedListElement from "../DeceasedListElement";
 
-import en from "../../locales/en.json";
-import ru from "../../locales/ru.json";
-const translations = { en, ru };
-
+import t from "../../locales/dictionary";
 import styles from "./deceasedList.module.css";
 
 interface Deceased {
@@ -18,12 +15,7 @@ interface DeceasedListProps {
 	deceasedList: Deceased[];
 }
 
-// TODO: extract dictionaries to single file
-
 export default function DeceasedList({ deceasedList }: DeceasedListProps) {
-	const language = "en";
-	const t = translations[language];
-
 	return (
 		<div className={styles.mainContainer}>
 			<div className={styles.columns}>
