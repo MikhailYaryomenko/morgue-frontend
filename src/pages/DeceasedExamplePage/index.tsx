@@ -6,6 +6,8 @@ import t from "../../locales/dictionary";
 import styles from "./deceasedExamplePage.module.css";
 import DeceasedList from "../../components/DeceasedList";
 
+import { Plus } from "lucide-react";
+
 interface Deceased {
 	id: string;
 	deceasedId: string;
@@ -61,7 +63,12 @@ export default function DeceasedExamplePage() {
 					name="name"
 					required
 				/>
-				<button type="button" onClick={handleCreate}>
+				<button
+					type="button"
+					onClick={handleCreate}
+					className="btn btn-primary d-inline-flex align-items-center gap-2"
+				>
+					<Plus size={18} />
 					{t.deceasedExample.addDeceased}
 				</button>
 			</div>
