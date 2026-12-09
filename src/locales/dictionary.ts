@@ -3,4 +3,4 @@ import ru from "../locales/ru.json";
 
 const translations = { en, ru };
 
-export default translations.ru;
+export default translations.en;

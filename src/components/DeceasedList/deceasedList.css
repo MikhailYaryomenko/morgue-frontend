@@ -1,0 +1,7 @@
+.table {
+	width: 100%;
+	max-width: 900px;
+	margin: 10px;
+	border: 1px solid #dee2e6;
+	border-radius: 8px;
+}

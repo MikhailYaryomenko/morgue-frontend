@@ -3,8 +3,8 @@ import { useEffect, useRef, useState } from "react";
 
 import t from "../../locales/dictionary";
 
-import styles from "./deceasedExamplePage.module.css";
-import DeceasedList from "../../components/DeceasedList";
+import DeceasedList from "../../components/DeceasedList/DeceasedList";
+import "./deceasedExamplePage.css";
 
 import { Plus } from "lucide-react";
 
@@ -51,13 +51,13 @@ export default function DeceasedExamplePage() {
 
 	return (
 		<>
-			<div>
-				<label htmlFor="name" className={styles.label}>
+			<div className="card d-flex flex-row align-items-center gap-2 p-3d">
+				<label htmlFor="name" className="h6">
 					{t.deceasedExample.enterDeceasedNumber}
 				</label>
 				<input
 					ref={deceasedIdRef}
-					className={styles.input}
+					className="form-control"
 					type="text"
 					id="name"
 					name="name"
