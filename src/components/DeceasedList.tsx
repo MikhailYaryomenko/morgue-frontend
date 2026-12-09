@@ -1,7 +1,6 @@
-import DeceasedListElement from "../DeceasedListElement";
+import DeceasedListElement from "./DeceasedListElement";
 
-import t from "../../locales/dictionary";
-import styles from "./deceasedList.module.css";
+import t from "../locales/dictionary";
 
 interface Deceased {
 	id: string;
@@ -17,13 +16,13 @@ interface DeceasedListProps {
 
 export default function DeceasedList({ deceasedList }: DeceasedListProps) {
 	return (
-		<div className={styles.mainContainer}>
-			<div className={styles.columns}>
-				<p>{t.deceasedColumns.createdAt}</p>
-				<p>{t.deceasedColumns.deceasedId}</p>
-				<p>{t.deceasedColumns.lastModifiedAt}</p>
+		<div className="container-fluid">
+			<div className="row rw-bold border-bottom py-3">
+				<div className="col">{t.deceasedColumns.createdAt}</div>
+				<div className="col">{t.deceasedColumns.deceasedId}</div>
+				<div className="col">{t.deceasedColumns.lastModifiedAt}</div>
 			</div>
-			<div className={styles.list}>
+			<div className="list-group list-group-flush">
 				{deceasedList.map((deceased) => (
 					<DeceasedListElement
 						key={deceased.id}
