@@ -49,6 +49,8 @@ export default function DeceasedExamplePage() {
 		getDeceased();
 	}, []);
 
+	// TODO: Add search
+
 	return (
 		<>
 			<div className="card d-flex flex-row align-items-center gap-2 p-3d">
