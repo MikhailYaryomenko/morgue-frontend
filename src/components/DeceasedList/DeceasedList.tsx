@@ -4,13 +4,7 @@ import "./deceasedList.css";
 
 import t from "../../locales/dictionary";
 
-interface Deceased {
-	id: string;
-	deceasedId: string;
-	deletionRequested: boolean;
-	createdAt: string;
-	lastModifiedAt: string;
-}
+import type { Deceased } from "../../types/deceased";
 
 interface DeceasedListProps {
 	deceasedList: Deceased[];
