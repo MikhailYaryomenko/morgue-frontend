@@ -1,3 +1,11 @@
+# Morgue frontend
+
+Copy `.env.example` to `.env.local` and set `VITE_API_URL` to the backend API root, including `/api`. Start the Spring backend with an account configured, then run `pnpm install --frozen-lockfile` and `pnpm dev`. Use `http://localhost:5173` for the backend's default development CORS policy. Without a configured URL the client uses same-origin `/api`.
+
+Sign in with a staff account. The access token stays in memory. Refreshing the page, signing out or reaching token expiry requires another login. Sign-out clears local state and cancels pending requests. Issued tokens remain valid on the server until expiry.
+
+Run `pnpm test` for the mocked HTTP integration tests, `pnpm lint` for ESLint and `pnpm build` for type checking and the production bundle.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

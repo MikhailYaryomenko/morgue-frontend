@@ -1,12 +1,6 @@
 import { formatDate } from "../utility/formatDate";
 
-interface Deceased {
-	id: string;
-	deceasedId: string;
-	deletionRequested: boolean;
-	createdAt: string;
-	lastModifiedAt: string;
-}
+import type { Deceased } from "../types/deceased";
 
 interface DeceasedListElementProps {
 	deceased: Deceased;

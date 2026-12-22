@@ -7,5 +7,20 @@
 		"createdAt": "created",
 		"deceasedId": "deceased ID",
 		"lastModifiedAt": "last modified"
+	},
+	"auth": {
+		"records": "Deceased records",
+		"prompt": "Sign in with your staff account.",
+		"username": "Username",
+		"password": "Password",
+		"login": "Sign in",
+		"busy": "Signing in…",
+		"logout": "Sign out",
+		"expired": "Your session expired. Sign in again.",
+		"invalid": "Incorrect username or password.",
+		"network": "Unable to reach the server.",
+		"forbidden": "You do not have permission for this action.",
+		"missing": "Record not found.",
+		"failed": "Request failed. Please try again."
 	}
 }
